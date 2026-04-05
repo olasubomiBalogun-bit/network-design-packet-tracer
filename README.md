@@ -18,7 +18,12 @@ The network consists of:
 		Fault-tolerant links (backup paths)
     
     <img width="540" height="960" alt="image" src="https://github.com/user-attachments/assets/5cbfad1f-5dbc-4780-9a36-b5dd4355ea2d" />
+What I Learned
+		Network topology design
+		Device configuration (routers & switches)
+		Troubleshooting connectivity issues
+		Understanding real-world network structure
 
-    
+	
 
     
