@@ -17,7 +17,10 @@ The network consists of:
 	  Redundant links for reliability
 		Fault-tolerant links (backup paths)
     
-    <img width="540" height="960" alt="image" src="https://github.com/user-attachments/assets/5cbfad1f-5dbc-4780-9a36-b5dd4355ea2d" />
+
+![image](https://github.com/user-attachments/assets/26f828df-6e9b-4c1b-8abb-6ceed1d5a8e6)
+
+	
 What I Learned
 		Network topology design
 		Device configuration (routers & switches)
